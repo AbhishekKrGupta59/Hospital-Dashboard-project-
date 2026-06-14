@@ -52,6 +52,3 @@ Dashboard Development
 Healthcare Data Visualization
 Business Intelligence Reporting
 Excel Automation Techniques
-📷 Dashboard Preview
-
-(Add 
